@@ -1,8 +1,8 @@
 # Readme
-# FoodieGo
+# proyecto
 1. Contexto del problema
 Actualmente, algunos restaurantes y pequeños negocios presentan dificultades para organizar los pedidos de sus clientes y controlar las entregas realizadas por los repartidores. La falta de organización puede ocasionar confusiones en los pedidos, demoras y dificultades para conocer su estado.
-Por esta razón, se propone desarrollar **FoodieGo**, una aplicación que permita gestionar de manera organizada los clientes, restaurantes, repartidores y pedidos, facilitando el control de la información y el seguimiento del estado de cada pedido.
+Por esta razón, se propone desarrollar **proyecto**, una aplicación que permita gestionar de manera organizada los clientes, restaurantes, repartidores y pedidos, facilitando el control de la información y el seguimiento del estado de cada pedido.
 2. Análisis de requerimientos
 El sistema FoodieGo contará con las siguientes funcionalidades principales:
 **Requerimientos funcionales:**
@@ -24,7 +24,7 @@ El sistema FoodieGo contará con las siguientes funcionalidades principales:
 
 ## 3. Diagrama de flujo de la aplicación
 
-El siguiente diagrama representa el proceso general que seguirá FoodieGo desde el inicio del sistema hasta la gestión de los pedidos.
+El siguiente diagrama representa el proceso general que seguirá proyecto desde el inicio del sistema hasta la gestión de los pedidos.
 
 ```mermaid
 flowchart TD
